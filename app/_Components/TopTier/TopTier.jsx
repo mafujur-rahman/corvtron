@@ -11,11 +11,10 @@ export default function TopTier() {
     "https://cdn.prod.website-files.com/64eda916ec10005d85a2aa19/64ef34ce9cc076ffcb43583c_RiACT_Customer_Simens.svg",
   ];
 
-  // h2 text
   const title = [
     "Working with ",
-    <span className="text-[#ff0000]">top-tier</span>,
-    " customers"
+    <span key="top-tier" className="text-[#ff0000]">top-tier</span>,
+    " customers",
   ];
 
   return (
@@ -62,7 +61,7 @@ export default function TopTier() {
           {logos.map((src, i) => (
             <div
               key={i}
-              className="r__top__logos__container"
+              className="r__top__logos__container "
             >
               <Image
                 src={src}
