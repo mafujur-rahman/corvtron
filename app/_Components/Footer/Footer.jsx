@@ -19,7 +19,7 @@ export default function Footer() {
 
     // upward motion
     const tween = gsap.to(logo, {
-      y: -50,
+      y: -60,
       ease: "power1.out",
       scrollTrigger: {
         trigger: floatContainer,
@@ -38,23 +38,23 @@ export default function Footer() {
   }, []);
 
   return (
-    <footer className="relative section__top text-white mt-20 md:mt-40 lg:mt-50 xl:mt-80 overflow-visible">
+    <footer className="relative section__top text-white mt-28 md:mt-50 lg:mt-50 xl:mt-80 overflow-visible">
       {/* Floating logo container */}
       <div
         ref={floatContainerRef}
         className="absolute bottom-full left-0 w-full h-[20vh] md:h-[30vh] lg:h-[40vh] -mb-[35vh] md:-mb-[45vh] lg:-mb-[50vh] overflow-visible reflection-effect"
-        style={{ "--image-url": 'url(/Logo.png)' }}
+        style={{ "--image-url": 'url(/footer-logo.png)' }}
       >
         <div className="relative z-0 w-full h-full flex justify-center items-end">
           {/* Logo */}
           <img
             ref={logoRef}
-            src="/Logo.png"
+            src="/footer-logo.png"
             alt="Logo"
-            className="absolute top-[-8%] h-auto object-contain z-10
-             w-[35vw] scale-[2.5]        /* Default (mobile): bigger */
-             md:w-[25vw] md:scale-[2.5] /* Medium screens */
-             lg:w-[18vw] lg:scale-[2.1] /* Large & above (same as before) */"
+            className="absolute top-[-20%] h-auto object-contain z-10
+             w-[25vw] scale-[2.2]        /* Default (mobile): bigger */
+             md:w-[20vw] md:scale-[2.2] /* Medium screens */
+             lg:w-[12vw] lg:scale-[2.0] /* Large & above (same as before) */"
           />
 
 
