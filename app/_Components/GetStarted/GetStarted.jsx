@@ -11,7 +11,7 @@ export default function GetStarted() {
       tag: "RIFLEX RUNTIME",
       title: (
         <>
-          For <span className="text-[#FB3EFF]">manufacturers</span>
+          For <span className="text-[#ff0000]">manufacturers</span>
         </>
       ),
       description:
@@ -19,14 +19,14 @@ export default function GetStarted() {
       points: ["Simple to use", "Fast to configure", "One interface for everything"],
       note: "Subscription or lifetime model",
       button: "Request Quote",
-      color: "#FB3EFF",
+      color: "#ff0000",
     },
     {
       id: 2,
       tag: "RIFLEX DEVELOPER",
       title: (
         <>
-          For <span className="text-[#00D1FF]">integrators</span>
+          For <span className="text-[#ff0000]">integrators</span>
         </>
       ),
       description:
@@ -34,7 +34,7 @@ export default function GetStarted() {
       points: ["Connect hardware easily", "Simulate and sell", "Deploy faster"],
       note: "Launching soon",
       button: "Join Beta",
-      color: "#00D1FF",
+      color: "#ff0000",
     },
   ];
 
@@ -58,7 +58,7 @@ export default function GetStarted() {
             <section className="r__get__container">
               {/* Card 1 */}
               <div className="r__get__card__parent p-8">
-                <p className="border border-dashed border-[#FB3EFF] inline-block px-3 py-1 text-xs mb-4 rounded">
+                <p className="border border-dashed border-[#ff0000] inline-block px-3 py-1 text-xs mb-4 rounded">
                   RIFLEX RUNTIME
                 </p>
                 <h3 className="heading__four mb-4">
@@ -85,7 +85,7 @@ export default function GetStarted() {
 
               {/* Card 2 */}
               <div className="r__get__card__parent p-8">
-                <p className="text-white border border-dashed border-[#00D1FF] inline-block px-3 py-1 text-xs mb-4 rounded">
+                <p className="text-white border border-dashed border-[#ff0000] inline-block px-3 py-1 text-xs mb-4 rounded">
                   RIFLEX DEVELOPER
                 </p>
                 <h3 className="heading__four mb-4">
